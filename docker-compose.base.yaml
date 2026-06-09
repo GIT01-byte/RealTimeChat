@@ -12,7 +12,7 @@ services:
   # rt_chat-media-postgres	        БД медиа
   # rt_chat-media-api	              Media FastAPI
   # rt_chat-media-clamav            Clamav сканер вирусов
-  
+
   # --- БАЛАНСИРОВЩИК (Nginx) ---
   rt_chat-nginx:
     image: nginx:stable-alpine
@@ -84,7 +84,7 @@ services:
     restart: unless-stopped
     networks:
       - app-network
-    
+
   rt_chat-chat-redis:
     image: redis:8
     container_name: rt_chat-chat-redis

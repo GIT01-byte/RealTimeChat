@@ -21,6 +21,7 @@ prometheus-fastapi-instrumentator = "^7.1.0"
 dishka = "^1.8.0"
 aio-pika = "^9.6.1"
 python-magic = "^0.4.27"
+pre-commit = "^4.6.0"
 
 [dependency-groups]
 dev = [

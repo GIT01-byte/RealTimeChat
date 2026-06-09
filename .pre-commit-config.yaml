@@ -1,0 +1,19 @@
+repos:
+  # 1. Базовые проверки файлов (отступы, окончания строк, валидация YAML)
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+
+  # 2. Ruff для проверки (линтинга), сортировки импортов и форматирования
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.16
+    hooks:
+      # Запуск линтера, автоисправление ошибок и сортировка импортов (замена flake8 и isort)
+      - id: ruff
+        args: [ --fix ]
+      # Автоматическое форматирование кода (замена black)
+      - id: ruff-format

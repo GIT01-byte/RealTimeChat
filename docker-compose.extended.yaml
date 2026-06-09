@@ -14,7 +14,7 @@ services:
   # rt_chat-media-outbox_producer	  Outbox воркер (Ext)
   # rt_chat-media-file_processor	  File processor (Ext)
   # rt_chat-media-clamav            Clamav сканер вирусов
-  
+
   # --- БАЛАНСИРОВЩИК (Nginx) ---
   rt_chat-nginx:
     image: nginx:stable-alpine

@@ -1,4 +1,4 @@
-# Users Service 
+# Users Service
 
 ## Гайд по интеграции в другие проекты
 

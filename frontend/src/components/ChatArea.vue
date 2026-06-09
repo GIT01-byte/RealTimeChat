@@ -160,7 +160,11 @@ function isOwn(m) {
 }
 
 function formatTime(ts) {
-  return ts 
+<<<<<<< HEAD
+  return ts
+=======
+  return ts
+>>>>>>> master
     ? new Date(ts).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })
     : new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })
 }

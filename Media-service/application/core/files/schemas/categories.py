@@ -118,7 +118,9 @@ def _override_category_from_env(category: FileCategory) -> FileCategory:
     max_size_bytes = _parse_int(_get_category_env(category.name, "MAX_SIZE_BYTES"))
     max_size_mb = _parse_int(_get_category_env(category.name, "MAX_SIZE_MB"))
     extensions = _parse_extensions(_get_category_env(category.name, "EXTENSIONS"))
-    content_types = _parse_content_types(_get_category_env(category.name, "CONTENT_TYPES"))
+    content_types = _parse_content_types(
+        _get_category_env(category.name, "CONTENT_TYPES")
+    )
     max_width = _parse_int(_get_category_env(category.name, "MAX_WIDTH"))
     max_height = _parse_int(_get_category_env(category.name, "MAX_HEIGHT"))
 
@@ -130,7 +132,9 @@ def _override_category_from_env(category: FileCategory) -> FileCategory:
 
     return FileCategory(
         name=category.name,
-        content_types=content_types if content_types is not None else category.content_types,
+        content_types=content_types
+        if content_types is not None
+        else category.content_types,
         extensions=extensions if extensions is not None else category.extensions,
         max_size=new_max_size,
         max_width=max_width if max_width is not None else category.max_width,

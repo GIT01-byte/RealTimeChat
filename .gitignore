@@ -208,3 +208,4 @@ node_modules/
 .ruff_cache
 .amazonq
 Media-service/application/clamav_data/freshclam.dat
+**/clamav_data/*.cvd
