@@ -1,5 +1,7 @@
 # 💬 RealTimeChat
 
+[![CodeFactor](https://www.codefactor.io/repository/github/git01-byte/realtimechat/badge/main)](https://www.codefactor.io/repository/github/git01-byte/realtimechat/overview/main)
+
 Мессенджер реального времени на основе WebSockets с регистрацией/аутентификацией и обменом медиафайлами.
 
 ## 🌐 Попробовать
